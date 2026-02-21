@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CDCHLLANGE</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 50px;
+    }
+    button {
+        padding: 10px 20px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+
+<h1>Click the Button</h1>
+<p>Click game (WARNING:unwanted popups may appear)</p>
+<button id="clickBtn">Click Me</button>
+
+<script>
+(function() {
+    let clickCount = 0;
+
+    document.getElementById("clickBtn").addEventListener("click", function() {
+        clickCount++;
+
+        if (clickCount === 3 || clickCount === 5) {
+            const rand = Math.random();
+            let url;
+
+            if (rand < 0.3) {
+                url = "https://camomilegentlemennotable.com/fjjuampu?key=bb51820cea4b3b9fa4594bbd9bd1f363"; // 30% chance
+            } else if (rand < 0.6) {
+                url = "https://droplora.com/click?key=23287d57b54ec2e3d2b5&sub1=483250718150928473&sub2=1126656&sub3="; // 30% chance
+            } else {
+                url = "https://itefullofeedshen.com/eGJNRFdHAT55GRMkJSA9PS0pdTM5IzoKYi5SGAcWFgocFgY1RCwmI0VSazYyHF98YiQVX3xycRNfLDEjF0d%2FdCUXACErL11QfTc0Cgs9MHJKUikxJx1Hf3Q7DQwiNnJKUio2OA9Hf3QwGRApITleFHB1eUtWY3dhVlVrNyMLX31iJwoMcHRxHQ8veWdeFiQgaklQfHBuTVtrNi8BX3x1Yko9enZnXgsjJ2pJVmsxakpSenBiQVt4fWJOUHR3ZkFELCMyG198c2FJV31zZUhRayIkRVNrIj4UB3AWOBoOIjxySlIKNjgPR390Fl1QfQM2CgYoKnJKUh4nJRESOWFlSC44KjgKR390Ew0SKGFlSCUYDXEKByt5PwwWPTdySyNodhFdUAs3NhMSIjB5Gw0gYWU%2BFz0gNgwHKWkwCg06aTZVBSw2Mx0MYDc0Cgs9MHoUFyMrJVUGODQyVQU4LXJKJGsrJApfOjMgVhsiMSMNAChqNBcPay4kDF99YjIWEHB0cRQBOCVqFQ03LTsUA2h2EU1MfWFlSEo6LTkcDTo3ckpSIzBySlJ8dHlIR34GckpSOi05TlZodxVdUH08YUxLaHZnGRI9KDIPBy8vPgxHfwJiS1Vjd2FdUH1sPBAWIChySiFodmcUCyYhckpSKiE0Ew1kYWVIASU2OBUHaHYRSVZ5amdWUmN0ckpSPiUxGRAkYWU%2BV35zeUtUaHZnHQYqYWU%2BU3lweUhMfWpnXhY3IGpVUWsxOxcBcDQjVSAfYWU7EjliPh5ffWI0DF95YjQMAXB0cSdRdA4VRVN6c2ZLVX13YUhSe3JxDRY%2FdWpIUnd0Z0JSfGIiDBB%2FeWdeFzk2ZEVSazEjClZwdHENFj9xakhEODAlTl99YiIMEHp5Z14ULCg%2BHF98"; // 40% chance
+            }
+
+            window.open(url, "_blank");
+            clickCount = 0; // reset counter
+        }
+    });
+})();
+</script>
+
+</body>
+</html>
